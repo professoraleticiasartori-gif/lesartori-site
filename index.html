@@ -77,6 +77,9 @@ nav a:hover{color:var(--magenta)}
 .destaque .btn{align-self:flex-start;margin-top:6px}
 .programa{border-top:1px solid var(--vinho);padding-top:18px}
 .programa .sub-alunas{font-size:24px;margin:30px 0 2px;padding-top:18px;border-top:1px solid var(--ouro-claro)}
+.nav-prod{border:1px solid rgba(244,217,228,.6);border-radius:10px;padding:8px 14px!important;background:rgba(244,217,228,.14);color:#FBE4EC!important}
+.ver-todos{display:block;margin-top:22px;padding:14px 18px;text-align:center;border:1px solid rgba(244,217,228,.6);border-radius:10px;background:rgba(244,217,228,.14);color:#FBE4EC;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.ver-todos:hover{background:rgba(244,217,228,.26)}
 .programa h3{font-size:30px;margin-bottom:4px}
 .programa>.olho{margin-bottom:10px}
 .prod{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--ouro-claro);text-decoration:none}
@@ -215,11 +218,13 @@ header{background:rgba(18,10,14,.92);backdrop-filter:blur(6px)}
     <a href="#inicio" aria-label="Le Sartori, início"><img src="logo-le-sartori.png" alt="Le Sartori" width="320" height="117"></a>
     <p class="lema">Do planejamento à sala de aula: ballet ensinado com propósito e método.</p>
     <nav aria-label="Menu principal"><ul>
+      <li><a class="nav-prod" href="produtos/">Meus produtos</a></li>
       <li><a href="#metodo">Método Online</a></li>
       <li><a href="#repertorio">Repertório</a></li>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#cursos">Cursos e serviços</a></li>
       <li><a href="#coreografias">Coreografias</a></li>
+      <li><a href="#lenda">LENDA</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul></nav>
@@ -285,6 +290,7 @@ header{background:rgba(18,10,14,.92);backdrop-filter:blur(6px)}
           <span><span class="cat">E-book · novo</span><strong>Ballet para Iniciantes</strong><small>Por onde começar: a aula, as posições, os passos e 4 balés de repertório.</small></span>
           <span class="seta" aria-hidden="true">→</span>
         </a>
+        <a class="ver-todos" href="produtos/">Ver todos os meus produtos →</a>
       </aside>
     </div>
   </section>
@@ -425,5 +431,6 @@ header{background:rgba(18,10,14,.92);backdrop-filter:blur(6px)}
   document.querySelectorAll('[data-ate]').forEach(function(el){if(hoje>new Date(el.getAttribute('data-ate')+'T23:59:59-03:00'))el.remove();});
 })();
 </script>
+<script src="novidades.js" defer></script>
 </body>
 </html>
