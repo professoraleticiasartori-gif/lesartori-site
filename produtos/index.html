@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meus produtos | Prof. Le Sartori, professora de ballet</title>
+<meta name="description" content="Todos os cursos, e-books e serviços da professora de ballet Le Sartori em um só lugar: Método Ballet Online, Entre Histórias, Ballet Preparatório, coreografias para eventos e mais.">
+<meta property="og:title" content="Meus produtos | Prof. Le Sartori">
+<meta property="og:description" content="Cursos, e-books e serviços da professora de ballet Le Sartori, separados por categoria.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lesartori.com.br/produtos/">
+<meta property="og:image" content="https://lesartori.com.br/entre-historias/img/capa_coppelia_baby.jpg">
+<meta name="theme-color" content="#120A0E">
+<link rel="canonical" href="https://lesartori.com.br/produtos/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#120A0E;--cartao:rgba(255,255,255,.035);--borda:rgba(201,169,106,.28);--texto:#E8DCE1;--suave:#B7A2AB;--claro:#F4E9ED;--magenta:#C2185B;--rosa:#F2A9C2;--ouro:#C9A96A;--display:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--fundo)}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:'Montserrat',system-ui,sans-serif;line-height:1.6;position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(18,10,14,.96) 0%,rgba(18,10,14,.9) 45%,rgba(18,10,14,.8) 100%),url(../fundo-aab.jpg) right 6% bottom/auto 92% no-repeat #120A0E;filter:grayscale(.25)}
+@media (max-width:760px){body::before{background:linear-gradient(rgba(18,10,14,.9),rgba(18,10,14,.94)),url(../fundo-aab.jpg) center bottom/auto 85% no-repeat #120A0E}}
+a{color:var(--rosa)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--borda);background:rgba(18,10,14,.92);backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
+.topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 20px;max-width:1180px;margin:0 auto}
+.topo img{height:52px;width:auto;display:block;filter:brightness(1.6) saturate(1.1)}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+nav a{color:var(--texto);text-decoration:none;padding:8px 0}
+nav a:hover,nav a[aria-current]{color:var(--rosa)}
+.hero{text-align:center;padding:64px 0 28px}
+.olho{margin:0;font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ouro)}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(44px,7vw,72px);line-height:1;margin:12px 0 14px;color:var(--claro)}
+h1 em{color:var(--rosa)}
+.hero p.intro{max-width:640px;margin:0 auto;color:var(--suave);font-size:16px}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px 0 0;padding:0;list-style:none}
+.cats a{display:inline-block;padding:10px 18px;border:1px solid rgba(244,217,228,.45);border-radius:10px;background:rgba(244,217,228,.08);color:#FBE4EC;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.cats a:hover{background:rgba(244,217,228,.2)}
+section.cat{padding:48px 0 8px;scroll-margin-top:90px}
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;border-bottom:1px solid var(--borda);padding-bottom:14px;margin-bottom:26px}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(32px,4vw,42px);line-height:1.05;margin:6px 0 0;color:var(--claro)}
+.cab p{margin:0;color:var(--suave);font-size:14px;max-width:460px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.prod{display:flex;flex-direction:column;background:var(--cartao);border:1px solid var(--borda);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--texto);transition:border-color .25s,transform .25s}
+.prod:hover{border-color:var(--rosa);transform:translateY(-3px)}
+.foto{position:relative;aspect-ratio:4/3;background:#24121B;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto.capa img{object-fit:contain;padding:12px}
+.selo{position:absolute;top:12px;left:12px;padding:5px 10px;border-radius:6px;background:var(--magenta);color:#fff;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.selo.breve{background:#3A1A2A;border:1px solid var(--ouro);color:#F3DFA2}
+.info{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1}
+.info .tipo{font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro)}
+.info h3{margin:0;font-family:var(--display);font-weight:600;font-size:26px;line-height:1.1;color:var(--claro)}
+.info p{margin:0;font-size:14px;color:var(--suave)}
+.info .mais{margin-top:auto;align-self:flex-start;display:inline-block;padding:10px 18px;border:1px solid rgba(244,217,228,.6);border-radius:10px;background:rgba(244,217,228,.14);color:#FBE4EC;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.prod:hover .mais{background:rgba(244,217,228,.26)}
+.misterio{aspect-ratio:4/3;display:grid;place-content:center;text-align:center;gap:6px;background:radial-gradient(circle at 50% 40%,rgba(194,24,91,.45),rgba(26,7,16,.95) 70%)}
+.misterio .mb{font-family:var(--display);font-style:italic;font-size:40px;color:#F3DFA2}
+.misterio .md{font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#FBE8EF}
+.lenda{margin:56px 0 0;padding:34px;border:1px solid var(--borda);border-radius:14px;background:rgba(91,26,56,.45);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:center}
+.lenda img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.lenda h2{margin-bottom:10px}
+.lenda p{color:var(--texto);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;background:var(--magenta);color:#fff;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.btn:hover{background:#9C1349;color:#fff}
+.ajuda{text-align:center;padding:56px 0 64px}
+.ajuda p{color:var(--suave);margin:0 0 18px}
+footer{border-top:1px solid var(--borda)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:26px 20px;max-width:1180px;margin:0 auto;font-size:13px;color:var(--suave)}
+.foot img{height:40px;width:auto;filter:brightness(1.6) saturate(1.1)}
+@media (max-width:760px){.lenda{grid-template-columns:1fr;padding:22px}.topo{justify-content:center}nav{justify-content:center}}
+</style>
+<!-- Meta Pixel Le Sartori -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1273662791544287');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"],a[href*="pay.kiwify"]');if(a)fbq('track','InitiateCheckout');},true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1273662791544287&ev=PageView&noscript=1"/></noscript>
+<!-- /Meta Pixel -->
+</head>
+<body>
+<header><div class="topo">
+  <a href="../index.html"><img src="../logo-le-sartori.png" alt="Le Sartori" width="320" height="117"></a>
+  <nav aria-label="Menu principal">
+    <a href="../index.html">Início</a>
+    <a href="./" aria-current="page">Meus produtos</a>
+    <a href="../index.html#sobre">Sobre mim</a>
+    <a href="../index.html#lenda">LENDA</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="olho">Catálogo Le Sartori</p>
+    <h1>Meus <em>produtos</em></h1>
+    <p class="intro">Tudo o que eu criei como professora de ballet, em um só lugar: para quem quer dançar, para quem ensina e para quem quer um momento especial com dança. Escolha a categoria e clique no produto para ver a página completa.</p>
+    <ul class="cats">
+      <li><a href="#alunas">Para alunas adultas</a></li>
+      <li><a href="#repertorio">Repertório</a></li>
+      <li><a href="#ebooks">E-books para professoras</a></li>
+      <li><a href="#cursos">Cursos para professoras</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+    </ul>
+  </div>
+
+  <section class="cat" id="alunas">
+    <div class="cab"><div><p class="olho">Para quem quer dançar</p><h2>Para alunas adultas</h2></div><p>Ballet clássico para mulheres adultas, do zero, 100% online e sem sair de casa.</p></div>
+    <div class="grade">
+      <a class="prod" href="https://cursos.lesartori.com.br/aula-inaugural/">
+        <div class="foto"><img src="https://cursos.lesartori.com.br/metodo-ballet-online/img/og.jpg" alt="Método Ballet Online por Le Sartori" loading="lazy"><span class="selo">Ao vivo 11/12</span></div>
+        <div class="info"><span class="tipo">Curso online</span><h3>Método Ballet Online</h3><p>Comece pela Aula Inaugural ao vivo, 11/12 às 20h. Vagas para a primeira turma.</p><span class="mais">Ver a aula inaugural</span></div>
+      </a>
+      <a class="prod" href="https://cursos.lesartori.com.br/ballet-para-iniciantes/">
+        <div class="foto capa"><img src="https://lh3.googleusercontent.com/d/1eN9rvx4si8TwRTHjo6tfxrH20TKUc4lc=s600" alt="Capa do e-book Ballet para Iniciantes" loading="lazy"><span class="selo">Novo</span></div>
+        <div class="info"><span class="tipo">E-book</span><h3>Ballet para Iniciantes</h3><p>Por onde começar: a aula, as posições, os passos e 4 balés de repertório.</p><span class="mais">Ver o e-book</span></div>
+      </a>
+      <a class="prod" href="https://cursos.lesartori.com.br/alongamento-sem-se-machucar/">
+        <div class="foto capa"><img src="https://lh3.googleusercontent.com/d/1iTlZRrl4FAso4_4y2qbb9MYfyJnJ96Z3=s600" alt="Capa do e-book Alongamento sem se machucar" loading="lazy"><span class="selo">Novo</span></div>
+        <div class="info"><span class="tipo">E-book</span><h3>Alongamento sem se machucar</h3><p>Rotina de 15 minutos para ganhar flexibilidade no ballet, com segurança.</p><span class="mais">Ver o e-book</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat" id="repertorio">
+    <div class="cab"><div><p class="olho">Projeto autoral · Entre Histórias</p><h2>Repertório para a sala de aula</h2></div><p>Os grandes balés de repertório adaptados em aulas prontas para Baby Class e Pré-Ballet.</p></div>
+    <div class="grade">
+      <a class="prod" href="../entre-historias/">
+        <div class="foto capa"><img src="../entre-historias/img/capa_coppelia_baby.jpg" alt="Capa do e-book Entre Histórias: Coppélia" loading="lazy"></div>
+        <div class="info"><span class="tipo">E-books · avulsos e combos</span><h3>Entre Histórias</h3><p>Coppélia, Esmeralda, Napoli e O Quebra-Nozes em aulas prontas, nas versões Baby e Pré.</p><span class="mais">Ver os e-books</span></div>
+      </a>
+      <a class="prod" href="../aula-de-natal/">
+        <div class="foto capa"><img src="../entre-historias/img/capa_quebranozes_baby.jpg" alt="Capa do e-book O Quebra-Nozes" loading="lazy"><span class="selo">Natal</span></div>
+        <div class="info"><span class="tipo">E-book</span><h3>Aula de Natal: O Quebra-Nozes</h3><p>A aula de dezembro pronta, com o conto, as cenas e o certificado.</p><span class="mais">Ver a aula de Natal</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat" id="ebooks">
+    <div class="cab"><div><p class="olho">Para quem ensina</p><h2>E-books para professoras</h2></div><p>Material pronto para planejar e dar aula com método.</p></div>
+    <div class="grade">
+      <a class="prod" href="../ballet-preparatorio/">
+        <div class="foto capa"><img src="../ballet-preparatorio/capa.jpg" alt="Capa do guia Ballet Preparatório 7 e 8 anos" loading="lazy"></div>
+        <div class="info"><span class="tipo">E-book</span><h3>Ballet Preparatório 7 e 8 anos</h3><p>Quatro aulas prontas, o que ensinar em cada idade e o ano todo planejado.</p><span class="mais">Ver o e-book</span></div>
+      </a>
+      <a class="prod" href="../ideias-coreografia/">
+        <div class="foto"><img src="../ideias-coreografia/professora-tablet.jpg" alt="Professora de ballet planejando a coreografia no tablet" loading="lazy"></div>
+        <div class="info"><span class="tipo">E-book</span><h3>Ideias para sua Coreografia</h3><p>17 ideias para a apresentação de fim de ano, separadas por idade.</p><span class="mais">Ver o e-book</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat" id="cursos">
+    <div class="cab"><div><p class="olho">Formação</p><h2>Cursos para professoras</h2></div><p>Didática, progressão e linguagem para ensinar ballet com propósito.</p></div>
+    <div class="grade">
+      <a class="prod" href="https://cursos.lesartori.com.br/didatica-ballet-adulto/">
+        <div class="foto"><img src="../flyer-curso-adulto.jpg" alt="Flyer do curso Do Plié ao Grand Jeté" loading="lazy"><span class="selo">12/12 · Praia Grande</span></div>
+        <div class="info"><span class="tipo">Curso presencial</span><h3>Do Plié ao Grand Jeté</h3><p>Didática para ballet adulto. Turma única em 12/12, na LENDA Boqueirão. Inscrições até 10/12.</p><span class="mais">Ver o curso</span></div>
+      </a>
+      <a class="prod" href="https://cursos.lesartori.com.br/minicurso/">
+        <div class="foto capa"><img src="../ideias-coreografia/lele-acenando.png" alt="A Lelê, mascote Le Sartori, acenando" loading="lazy"><span class="selo breve">Em breve</span></div>
+        <div class="info"><span class="tipo">Mini curso online</span><h3>Ballet Infantil: Da Brincadeira à Técnica</h3><p>9 videoaulas para quem ensina crianças de 2 a 6 anos. Entre na lista e saiba primeiro.</p><span class="mais">Quero saber mais</span></div>
+      </a>
+      <a class="prod" href="https://wa.me/5513974189463?text=Ol%C3%A1%2C%20Le!%20Quero%20ser%20avisada%20do%20Curso%20para%20Professores%20de%20Ballet%20Infantil.">
+        <div class="misterio" role="img" aria-label="Em breve"><span class="mb">Em breve</span><span class="md">Novidade para professoras</span></div>
+        <div class="info"><span class="tipo">Curso</span><h3>Curso para Professores de Ballet Infantil</h3><p>Ludicidade com fundamento: aulas que encantam a criança e têm objetivo claro para a professora.</p><span class="mais">Quero ser avisada</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat" id="servicos">
+    <div class="cab"><div><p class="olho">Sob medida</p><h2>Serviços</h2></div><p>Atendimento direto comigo, com orçamento personalizado.</p></div>
+    <div class="grade">
+      <a class="prod" href="../coreografia-casamento-15-anos-eventos.html">
+        <div class="foto"><img src="../casamento-capa.jpg" alt="Primeira dança de noivos com coreografia Le Sartori" loading="lazy"></div>
+        <div class="info"><span class="tipo">Eventos</span><h3>Coreografias para casamento, 15 anos e eventos</h3><p>A primeira dança, a valsa da debutante ou a homenagem em família, criada e ensaiada com calma.</p><span class="mais">Ver e pedir orçamento</span></div>
+      </a>
+      <a class="prod" href="https://wa.me/5513974189463?text=Ol%C3%A1%2C%20Le!%20Quero%20saber%20sobre%20a%20Mentoria%20Individual.">
+        <div class="foto"><img src="../le-flor.jpg" alt="Professora preparando aluna para apresentação" loading="lazy"></div>
+        <div class="info"><span class="tipo">Individual</span><h3>Mentoria Individual</h3><p>Planejamento de aulas, turmas, didática e carreira na dança para professoras e donas de escola.</p><span class="mais">Agendar conversa</span></div>
+      </a>
+      <a class="prod" href="https://wa.me/5513974189463?text=Ol%C3%A1%2C%20Le!%20Quero%20saber%20sobre%20o%20Coach%20para%20Bailarinos.">
+        <div class="foto"><img src="../palco-petipa.jpg" alt="Bailarinas no palco do Festival Petipá" loading="lazy"></div>
+        <div class="info"><span class="tipo">Para bailarinas</span><h3>Coach para Bailarinos Profissionais</h3><p>Audições, rotina de treino, repertório e escolhas de trajetória para quem quer seguir carreira.</p><span class="mais">Quero direcionamento</span></div>
+      </a>
+    </div>
+  </section>
+
+  <div class="lenda">
+    <img src="../adultas-lenda.jpg" alt="Aula de ballet adulto na LENDA" loading="lazy">
+    <div>
+      <p class="olho">Aulas presenciais em Praia Grande</p>
+      <h2>Quer fazer aula comigo pessoalmente?</h2>
+      <p>Na LENDA – Escola Nacional de Dança e Arte, a escola que eu fundei e dirijo, tem ballet para crianças, jovens e adultas, nas unidades Tupi e Boqueirão.</p>
+      <a class="btn" href="https://lendaescoladedanca.com.br" target="_blank" rel="noopener">Conhecer a LENDA</a>
+    </div>
+  </div>
+
+  <div class="ajuda">
+    <p>Ficou com dúvida sobre qual produto é para você? Me chama que eu te ajudo a escolher.</p>
+    <a class="btn" href="https://wa.me/5513974189463?text=Ol%C3%A1%2C%20Le!%20Vi%20seus%20produtos%20no%20site%20e%20quero%20ajuda%20para%20escolher.">Falar com a Le no WhatsApp</a>
+  </div>
+</main>
+
+<footer><div class="foot">
+  <img src="../logo-le-sartori.png" alt="Le Sartori" width="320" height="117">
+  <span>© 2026 Prof. Le Sartori · Todos os direitos reservados</span>
+</div></footer>
+<script src="../novidades.js" defer></script>
+</body>
+</html>
